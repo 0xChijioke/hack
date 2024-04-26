@@ -10,6 +10,9 @@ node_modules
 !.yarn/versions
 .eslintcache
 .DS_Store
-.vscode
 .idea
 .vercel
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
